@@ -1,0 +1,5 @@
+name: claim-annotator
+description: "Annotate evidence-backed claims with one UUID, and record every judged claim with its verdict in a claims index. Verification is evidence-backed against the citation ledger and what the session retrieved. Performs no retrieval of its own."
+category: research
+provides_hooks:
+  - transform_llm_output
